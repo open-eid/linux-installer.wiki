@@ -1,5 +1,5 @@
 Distro|Author|Comment|Version
-  --- | ---- | ----- | ----
+------|------|-------|-------
 Ubuntu|info@ria.ee|https://installer.id.ee/media/ubuntu|3.10 Official
 Ubuntu|Kalev Lember|in standard repo|Google Code
 Ubuntu|info@ria.ee|https://launchpad.net/~ria-id|RIA Beta

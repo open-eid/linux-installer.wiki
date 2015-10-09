@@ -7,3 +7,11 @@ Fedora|Mihkel Vain|in standard repo|3.10
 EL7|Mihkel Vain|https://copr.fedoraproject.org/coprs/mihkel/esteid-epel/|3.10
 Mageia|Sander Lepik|in standard repo|3.9
 OpenSUSE|Eugene Istomin|https://build.opensuse.org/project/show/home:conecenter:eid|3.8
+
+### # install-open-eid.sh script
+
+Tested and supported latest Ubuntu distros:
+14.04, 15.04
+
+Should work:
+other debian based distros

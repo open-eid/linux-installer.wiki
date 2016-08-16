@@ -8,11 +8,12 @@ EL7|Mihkel Vain|https://copr.fedoraproject.org/coprs/mihkel/esteid-epel/|3.12.1
 Mageia|Sander Lepik|in standard repo|Stable 3.9, Latest 3.12
 OpenSUSE|Eugene Istomin|https://build.opensuse.org/project/show/home:conecenter:eid|3.8
 Arch Linux|kevku|https://wiki.archlinux.org/index.php/Estonian_ID-card|3.12.0
+Gentoo|Urmet|[open-eid/gentoo](/open-eid/gentoo)|3.12
 
 ### # install-open-eid.sh script
 
 Tested and supported latest Ubuntu distros:
-14.04, 15.10
+14.04, 16.04
 
 Should work:
 other debian based distros

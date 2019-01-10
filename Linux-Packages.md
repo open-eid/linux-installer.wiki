@@ -1,6 +1,6 @@
 Distro|Author|Comment|Version
 ------|------|-------|-------
-Ubuntu|info@ria.ee|https://installer.id.ee/media/ubuntu|3.12 Official
+Ubuntu|info@ria.ee|https://installer.id.ee/media/ubuntu|Latest
 Ubuntu|Martin-Éric Racine|in standard repo|[Google Code Fork](https://code.google.com/p/esteid/) Removed since ubuntu 18.04
 Ubuntu|info@ria.ee|https://launchpad.net/~open-eid|RIA Beta
 Fedora|Mihkel Vain|in standard repo|3.12.1

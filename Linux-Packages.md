@@ -7,7 +7,7 @@ Fedora|Mihkel Vain|in standard repo|3.12.1
 EL7|Mihkel Vain|https://copr.fedoraproject.org/coprs/mihkel/esteid-epel/|3.12.1
 Mageia|Sander Lepik|in standard repo|Stable 3.9, Latest 3.12
 OpenSUSE|Eugene Istomin|https://build.opensuse.org/project/show/home:conecenter:eid|3.8
-Arch Linux|kevku|https://wiki.archlinux.org/index.php/Estonian_ID-card|3.12.0
+Arch Linux|kevku|https://wiki.archlinux.org/index.php/Electronic_identification#Estonia|Latest
 Gentoo|Urmet|[open-eid/gentoo](/open-eid/gentoo)|Latest
 
 ### # install-open-eid.sh script

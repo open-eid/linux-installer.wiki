@@ -1,1 +1,0 @@
-* On Ubuntu 14.04+ the Apparmor profile for guest account restricts access to /run/pcscd/pcscd.comm and therefore under guest account open-eid software cannot be used without modifying system. See for detailed info and temporary workaround https://bugs.launchpad.net/ubuntu/+source/lightdm/+bug/1329923 (IB-4202)

@@ -13,7 +13,7 @@ Gentoo|Urmet|[open-eid/gentoo](/open-eid/gentoo)|Latest
 ### # install-open-eid.sh script
 
 Tested and supported latest Ubuntu distros:
-16.04, 18.04, 19.10, 20.04
+18.04, 19.10, 20.04, 21.04
 
 Should work:
 other debian based distros

@@ -12,7 +12,7 @@ Manjaro Linux|Edmund Laugasson|https://viki.pingviin.org/ID-kaart_Manjaro_Linuxi
 ### # install-open-eid.sh script
 
 Tested and supported latest Ubuntu distros:
-18.04, 20.04, 22.04, 22.10
+20.04, 22.04, 22.10
 
 Should work:
 other debian based distros

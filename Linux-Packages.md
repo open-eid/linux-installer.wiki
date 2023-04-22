@@ -8,6 +8,7 @@ Mageia|Sander Lepik|in standard repo|Stable 3.9, Latest 3.12
 Arch Linux|kevku|https://wiki.archlinux.org/index.php/Electronic_identification#Estonia|Latest
 Gentoo|Urmet|[open-eid/gentoo](/open-eid/gentoo)|Latest
 Manjaro Linux|Edmund Laugasson|https://viki.pingviin.org/ID-kaart_Manjaro_Linuxis|Latest
+NixOS|flokli|[NixOS Wiki](https://nixos.wiki/wiki/Web_eID)|NixOS unstable, NixOS 23.05|
 
 ### # install-open-eid.sh script
 

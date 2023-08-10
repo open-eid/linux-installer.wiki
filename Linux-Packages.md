@@ -13,7 +13,7 @@ NixOS|flokli|[NixOS Wiki](https://nixos.wiki/wiki/Web_eID)|NixOS unstable, NixOS
 ### # install-open-eid.sh script
 
 Tested and supported latest Ubuntu distros:
-20.04, 22.04, 22.10
+20.04, 22.04, 22.10, 23.04
 
 Should work:
 other debian based distros

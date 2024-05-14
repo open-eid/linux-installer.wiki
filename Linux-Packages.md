@@ -9,6 +9,7 @@ Arch Linux|kevku|https://wiki.archlinux.org/index.php/Electronic_identification#
 Gentoo|Urmet|[open-eid/gentoo](/open-eid/gentoo)|Latest
 Manjaro Linux|Edmund Laugasson|https://viki.pingviin.org/ID-kaart_Manjaro_Linuxis|Latest
 NixOS|flokli|[NixOS Wiki](https://nixos.wiki/wiki/Web_eID)|NixOS unstable, NixOS 23.05|
+Any distro|[minosimo](https://github.com/minosimo)|[Flathub](https://github.com/flathub/ee.ria.qdigidoc4)|Latest|
 
 ### # install-open-eid.sh script
 

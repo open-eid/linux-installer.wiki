@@ -14,7 +14,7 @@ Any distro|[minosimo](https://github.com/minosimo)|[Flathub](https://github.com/
 ### # install-open-eid.sh script
 
 Tested and supported latest Ubuntu distros:
-20.04, 22.04, 23.10
+20.04, 22.04, 24.04
 
 Should work:
 other debian based distros
